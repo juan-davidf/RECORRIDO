@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node5" appversion="6.1.8" apprev="17956">
+  <panorama id="node5">
+    <input levelingroll="0" levelbias="0.400" height="512" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="512" levelbiashidpi="1.000">
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-178.522">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40286896" tags="IMGS EI" comment="" heading="-178.522" title="" description="" datetime="" source="" customnodeid="" nodeid="node5" author="" copyright="" longitude="-76.54780448"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="40.4991" pan="-227.099" tilt="0" url="{node6}" title="" description="" target="149.42/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="141.753" pan="-20.3457" tilt="0" url="{node17}" title="" description="" target="57.6593/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="25.6107" pan="0.146858" tilt="0" url="{node7}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="48.2343" pan="-149.742" tilt="0" url="{node14}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="119.178" pan="-166.066" tilt="0" url="{node11}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="105.425" pan="-164.133" tilt="0" url="{node9}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="69.3188" pan="-164.605" tilt="0" url="{node8}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="67.6635" pan="-172.46" tilt="0" url="{node12}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="86.34" pan="-5.2545" tilt="0" url="{node13}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="38.1137" pan="-59.5536" tilt="0" url="{node15}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="65.5127" pan="-28.8156" tilt="0" url="{node16}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/Oiga, Mire, Vea (Salsa).mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input levelingroll="0" levelbias="0.400" height="512" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="512" levelbiashidpi="1.000">
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="252.545">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40310993" tags="IMGS EI" comment="" heading="252.545" title="" description="" datetime="" source="" customnodeid="" nodeid="node6" author="" copyright="" longitude="-76.54753089"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="40.4991" pan="383.968" tilt="0" url="{node5}" title="" description="" target="157.364/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="60.863" pan="401.965" tilt="0" url="{node7}" title="" description="" target="8.57835/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="105.681" pan="284.59" tilt="0" url="{node11}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="94.1991" pan="289.451" tilt="0" url="{node9}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="62.0659" pan="301.825" tilt="0" url="{node8}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="55.1971" pan="295.359" tilt="0" url="{node12}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="119.602" pan="412.757" tilt="0" url="{node13}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="55.7817" pan="326.432" tilt="0" url="{node14}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="78.1494" pan="377.93" tilt="0" url="{node15}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="104.741" pan="395.284" tilt="0" url="{node16}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="178.848" pan="404.871" tilt="0" url="{node17}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/Oiga, Mire, Vea (Salsa).mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelingroll="0" levelbias="0.400" height="512" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="512" levelbiashidpi="1.000">
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="177.781">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40263870" tags="IMGS EI" comment="" heading="177.781" title="" description="" datetime="" source="" customnodeid="" nodeid="node7" author="" copyright="" longitude="-76.54780984"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="60.863" pan="147.201" tilt="0" url="{node6}" title="" description="" target="131.423/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="144.18" pan="187.811" tilt="0" url="{node11}" title="" description="" target="178.015/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="25.6107" pan="176.45" tilt="0" url="{node5}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="33.5204" pan="255.475" tilt="0" url="{node15}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="130.263" pan="189.117" tilt="0" url="{node9}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="94.2688" pan="187.601" tilt="0" url="{node8}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="93.1196" pan="181.815" tilt="0" url="{node12}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="60.8908" pan="348.779" tilt="0" url="{node13}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="71.552" pan="196.216" tilt="0" url="{node14}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="44.8535" pan="311.437" tilt="0" url="{node16}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="118.104" pan="331.603" tilt="0" url="{node17}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/Oiga, Mire, Vea (Salsa).mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input levelingroll="0" levelbias="0.400" height="443" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="443" levelbiashidpi="1.000">
+      <level height="443" predecode="1" preload="1" width="443"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="46.5416">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40391553" tags="IMGS EI" comment="" heading="46.5416" title="" description="" datetime="" source="" customnodeid="" nodeid="node11" author="" copyright="" longitude="-76.54803606"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="144.18" pan="-123.429" tilt="0" url="{node7}" title="" description="" target="-32.0309/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="14.2637" pan="224.557" tilt="0" url="{node9}" title="" description="" target="110.616/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="119.178" pan="-121.003" tilt="0" url="{node5}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="105.681" pan="-101.413" tilt="0" url="{node6}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="49.9134" pan="-123.032" tilt="0" url="{node8}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="52.4797" pan="-112.747" tilt="0" url="{node12}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="202.718" pan="-129.05" tilt="0" url="{node13}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="74.1386" pan="-131.539" tilt="0" url="{node14}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="135.049" pan="223.299" tilt="0" url="{node15}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="173.096" pan="224.111" tilt="0" url="{node16}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="249.432" pan="220.329" tilt="0" url="{node17}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/Oiga, Mire, Vea (Salsa).mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input levelingroll="0" levelbias="0.400" height="443" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="443" levelbiashidpi="1.000">
+      <level height="443" predecode="1" preload="1" width="443"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="88.938">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40378733" tags="Pano2VR6" comment="" heading="88.938" title="" description="" datetime="" source="" customnodeid="" nodeid="node9" author="" copyright="" longitude="-76.54804051"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="14.2637" pan="86.9535" tilt="0" url="{node11}" title="" description="" target="$fwd" skinid="ht_node" id="Point01"/>
+      <hotspot distance="36.1134" pan="-75.7658" tilt="0" url="{node8}" title="" description="" target="3.24419/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="105.425" pan="-76.6727" tilt="0" url="{node5}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="94.1991" pan="-54.1558" tilt="0" url="{node6}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="130.263" pan="-79.7263" tilt="0" url="{node7}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="39.7038" pan="-62.3828" tilt="0" url="{node12}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="188.549" pan="-86.1706" tilt="0" url="{node13}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="59.9158" pan="-88.214" tilt="0" url="{node14}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="120.789" pan="265.546" tilt="0" url="{node15}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="158.833" pan="266.467" tilt="0" url="{node16}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="235.209" pan="262.47" tilt="0" url="{node17}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/Oiga, Mire, Vea (Salsa).mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input levelingroll="0" levelbias="0.400" height="512" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="512" levelbiashidpi="1.000">
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="268.082">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40347406" tags="Pano2VR6" comment="" heading="268.082" title="" description="" datetime="" source="" customnodeid="" nodeid="node8" author="" copyright="" longitude="-76.54795468"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="36.1134" pan="283.378" tilt="0" url="{node9}" title="" description="" target="-86.6645/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="9.52703" pan="178.089" tilt="0" url="{node12}" title="" description="" target="178.886/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="25.8513" pan="433.405" tilt="0" url="{node14}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="69.3188" pan="101.999" tilt="0" url="{node5}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="62.0659" pan="137.362" tilt="0" url="{node6}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="94.2688" pan="97.9015" tilt="0" url="{node7}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="49.9134" pan="278.509" tilt="0" url="{node11}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="153.169" pan="90.5329" tilt="0" url="{node13}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="87.3496" pan="437.078" tilt="0" url="{node15}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="124.929" pan="440.551" tilt="0" url="{node16}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="202.114" pan="437.815" tilt="0" url="{node17}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+      <hotspot pan="-254.24" tilt="-26.65" url="images/pregunta2.jpg" title="" description="" target="" skinid="ht_image" id="Point12"/>
+      <hotspot pan="-274.9" tilt="-28.18" url="images/pregunta3.png" title="" description="" target="" skinid="ht_image" id="Point13"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/Oiga, Mire, Vea (Salsa).mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input levelingroll="0" levelbias="0.400" height="443" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="443" levelbiashidpi="1.000">
+      <level height="443" predecode="1" preload="1" width="443"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="99.2327">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40347407" tags="IMGS EI" comment="" heading="99.2327" title="" description="" datetime="" source="" customnodeid="" nodeid="node12" author="" copyright="" longitude="-76.54786885"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="9.52703" pan="189.239" tilt="0" url="{node8}" title="" description="" target="108.534/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="153.059" pan="278.118" tilt="0" url="{node13}" title="" description="" target="5.84261/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="67.6635" pan="-74.7058" tilt="0" url="{node5}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="55.1971" pan="-37.9532" tilt="0" url="{node6}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="93.1196" pan="-76.7338" tilt="0" url="{node7}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="52.4797" pan="119.944" tilt="0" url="{node11}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="39.7038" pan="127.912" tilt="0" url="{node9}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="29.7307" pan="246.498" tilt="0" url="{node14}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="89.6582" pan="262.242" tilt="0" url="{node15}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="126.532" pan="267.421" tilt="0" url="{node16}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="204.029" pan="266.332" tilt="0" url="{node17}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+      <hotspot pan="-351.33" tilt="12.53" url="images/TRANSMEDIA.png" title="" description="" target="" skinid="ht_image" id="Point12"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/TRANSMEDIA_mezcla.mp3"/>
+        <source url="media/TRANSMEDIA_mezcla.mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node13">
+    <input levelingroll="0" levelbias="0.400" height="443" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="443" levelbiashidpi="1.000">
+      <level height="443" predecode="1" preload="1" width="443"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="91.7322">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40209784" tags="IMGS EI" comment="" heading="91.7322" title="" description="" datetime="" source="" customnodeid="" nodeid="node13" author="" copyright="" longitude="-76.54789567"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="153.059" pan="90.6177" tilt="0" url="{node12}" title="" description="" target="90.0067/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="128.689" pan="97.5748" tilt="0" url="{node14}" title="" description="" target="-91.1351/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="37.1062" pan="129.889" tilt="0" url="{node16}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="62.5679" pan="228.853" tilt="0" url="{node17}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="86.34" pan="84.9997" tilt="0" url="{node5}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="119.602" pan="71.9441" tilt="0" url="{node6}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="60.8908" pan="82.7307" tilt="0" url="{node7}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="202.718" pan="96.1409" tilt="0" url="{node11}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="188.549" pan="96.6236" tilt="0" url="{node9}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="153.169" pan="94.1831" tilt="0" url="{node8}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="71.1801" pan="110.774" tilt="0" url="{node15}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+      <hotspot pan="-178.72" tilt="7" url="images/COMUNICACIÓN SOCIAL.png" title="" description="" target="" skinid="ht_image" id="Point12"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/COMUNICACION SOCIAL_mezcla.mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node14">
+    <input levelingroll="0" levelbias="0.400" height="443" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="443" levelbiashidpi="1.000">
+      <level height="443" predecode="1" preload="1" width="443"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="280.298">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40324916" tags="IMGS EI" comment="" heading="280.298" title="" description="" datetime="" source="" customnodeid="" nodeid="node14" author="" copyright="" longitude="-76.54801369"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="128.689" pan="106.141" tilt="0" url="{node13}" title="" description="" target="-1.11447/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="61.5736" pan="450.835" tilt="0" url="{node15}" title="" description="" target="-91.2806/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="48.2343" pan="129.078" tilt="0" url="{node5}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="25.8513" pan="265.621" tilt="0" url="{node8}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="55.7817" pan="174.185" tilt="0" url="{node6}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="71.552" pan="118.733" tilt="0" url="{node7}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="74.1386" pan="282.217" tilt="0" url="{node11}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="59.9158" pan="283.146" tilt="0" url="{node9}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="29.7307" pan="247.563" tilt="0" url="{node12}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="99.3304" pan="454.622" tilt="0" url="{node16}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="176.351" pan="450.677" tilt="0" url="{node17}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+      <hotspot pan="-206.16" tilt="0.43" url="images/pregunta4.png" title="" description="" target="" skinid="ht_image" id="Point12"/>
+      <hotspot pan="-208.79" tilt="-12.42" url="images/pregunta5.png" title="" description="" target="" skinid="ht_image" id="Point13"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/Oiga, Mire, Vea (Salsa).mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node15">
+    <input levelingroll="0" levelbias="0.400" height="443" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="443" levelbiashidpi="1.000">
+      <level height="443" predecode="1" preload="1" width="443"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="266.27">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40270295" tags="IMGS EI" comment="" heading="266.27" title="" description="" datetime="" source="" customnodeid="" nodeid="node15" author="" copyright="" longitude="-76.54810489"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="61.5736" pan="256.807" tilt="0" url="{node14}" title="" description="" target="-75.8297/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="38.1088" pan="86.7189" tilt="0" url="{node16}" title="" description="" target="-114.138/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="33.5204" pan="163.964" tilt="0" url="{node7}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="38.1137" pan="205.238" tilt="0" url="{node5}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="78.1494" pan="211.655" tilt="0" url="{node6}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="135.049" pan="263.027" tilt="0" url="{node11}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="120.789" pan="262.878" tilt="0" url="{node9}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="87.3496" pan="255.266" tilt="0" url="{node8}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="89.6582" pan="249.279" tilt="0" url="{node12}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="71.1801" pan="105.312" tilt="0" url="{node13}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="114.777" pan="436.564" tilt="0" url="{node17}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+      <hotspot pan="-224.04" tilt="-8.49" url="images/pregunta6.png" title="" description="" target="" skinid="ht_image" id="Point12"/>
+      <hotspot pan="-230.53" tilt="3.11" url="images/pregunta8.png" title="" description="" target="" skinid="ht_image" id="Point13"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/Oiga, Mire, Vea (Salsa).mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node16">
+    <input levelingroll="0" levelbias="0.400" height="443" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="443" levelbiashidpi="1.000">
+      <level height="443" predecode="1" preload="1" width="443"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="266.272">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40236024" tags="IMGS EI" comment="" heading="266.272" title="" description="" datetime="" source="" customnodeid="" nodeid="node16" author="" copyright="" longitude="-76.54810220"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="38.1088" pan="266.721" tilt="0" url="{node15}" title="" description="" target="78.8078/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="77.5572" pan="431.595" tilt="0" url="{node17}" title="" description="" target="50.5123/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="37.1062" pan="124.428" tilt="0" url="{node13}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="65.5127" pan="235.978" tilt="0" url="{node5}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="104.741" pan="229.011" tilt="0" url="{node6}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="44.8535" pan="219.928" tilt="0" url="{node7}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="173.096" pan="263.841" tilt="0" url="{node11}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="158.833" pan="263.801" tilt="0" url="{node9}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="124.929" pan="258.741" tilt="0" url="{node8}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="126.532" pan="254.46" tilt="0" url="{node12}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="99.3304" pan="260.596" tilt="0" url="{node14}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+      <hotspot pan="-318.91" tilt="-4.23" url="images/pregunta7.png" title="" description="" target="" skinid="ht_image" id="Point12"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/Oiga, Mire, Vea (Salsa).mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node17">
+    <input levelingroll="0" levelbias="0.400" height="443" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" levelingpitch="0" width="443" levelbiashidpi="1.000">
+      <level height="443" predecode="1" preload="1" width="443"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="260.067">
+      <start pan="0" tilt="0" projection="4" fov="70"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" tilt="90" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata info="" latitude="3.40168551" tags="IMGS EI" comment="" heading="260.067" title="" description="" datetime="" source="" customnodeid="" nodeid="node17" author="" copyright="" longitude="-76.54827923"/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label borderradius="1" height="20" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" textalpha="1" bordercolor="0x000000" wordwrap="1" backgroundalpha="1" borderalpha="1" width="180" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0"/>
+      <hotspot distance="77.5572" pan="245.39" tilt="0" url="{node16}" title="" description="" target="80.9871/0/70" skinid="ht_node" id="Point01"/>
+      <hotspot distance="141.753" pan="238.243" tilt="0" url="{node5}" title="" description="" target="-49.3895/0/70" skinid="ht_node" id="Point02"/>
+      <hotspot distance="62.5679" pan="217.188" tilt="0" url="{node13}" title="" description="" target="$fwd" skinid="ht_node" id="Point03"/>
+      <hotspot distance="178.848" pan="232.393" tilt="0" url="{node6}" title="" description="" target="$fwd" skinid="ht_node" id="Point04"/>
+      <hotspot distance="118.104" pan="233.89" tilt="0" url="{node7}" title="" description="" target="$fwd" skinid="ht_node" id="Point05"/>
+      <hotspot distance="249.432" pan="253.855" tilt="0" url="{node11}" title="" description="" target="$fwd" skinid="ht_node" id="Point06"/>
+      <hotspot distance="235.209" pan="253.599" tilt="0" url="{node9}" title="" description="" target="$fwd" skinid="ht_node" id="Point07"/>
+      <hotspot distance="202.114" pan="249.8" tilt="0" url="{node8}" title="" description="" target="$fwd" skinid="ht_node" id="Point08"/>
+      <hotspot distance="204.029" pan="247.166" tilt="0" url="{node12}" title="" description="" target="$fwd" skinid="ht_node" id="Point09"/>
+      <hotspot distance="176.351" pan="250.446" tilt="0" url="{node14}" title="" description="" target="$fwd" skinid="ht_node" id="Point10"/>
+      <hotspot distance="114.777" pan="250.361" tilt="0" url="{node15}" title="" description="" target="$fwd" skinid="ht_node" id="Point11"/>
+      <hotspot pan="-298.14" tilt="1.83" url="images/PUBLICIDAD.png" title="" description="" target="" skinid="ht_image" id="Point12"/>
+    </hotspots>
+    <media>
+      <sound pan="-1.000" tilt="-1.000" loop="0" field="90.000" tiltsize="10.000" level="1.000" startmutedmobile="0" nodechangekeep="0" mode="0" pansize="10.000" ambientlevel="0.000" id="_background">
+        <source url="media/PUBLICIDAD_mezcla.mp3"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" type="crossdissolve" softedge="0" zoomin="0" enabled="1" blendtime="1" zoomfov="20" zoomout="0" blendcolor="0x000000" zoomspeed="2"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control lockedmouse="0" invertcontrol="1" hideabout="0" sensitivity="8" contextfullscreen="1" rubberband="0" lockedkeyboard="0" contextprojections="0" invertwheel="0" lockedkeyboardzoom="0" lockedwheel="0" speedwheel="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <masternode>
+    <userdata info="" latitude="" tags="" comment="" heading="0" title="" description="" datetime="" source="" customnodeid="" nodeid="master" author="" copyright="" longitude=""/>
+  </masternode>
+</tour>
